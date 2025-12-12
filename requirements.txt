@@ -1,1 +1,12 @@
 streamlit
+pandas
+numpy
+requests
+sqlalchemy
+plotly
+pydeck
+fastparquet
+fuzzywuzzy
+python-levenshtein
+tqdm
+pyarrow
